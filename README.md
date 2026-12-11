@@ -4,7 +4,7 @@
 
 # 👋 Hi — I'm Zylto
 
-Half-Korean robotics student. I tinker with machine learning, building local AI tools and voice systems. I code mainly in Python and C#.
+Half-Korean robotics student. I tinker with machine learning, building local AI tools and voice systems. I code mainly in Python.
 
 [🇰🇷 한국어](https://github.com/Zylto11/Zylto11/blob/main/README-KR.md) | [🇯🇵 日本語](https://github.com/Zylto11/Zylto11/blob/main/README-JP.md)
 
@@ -33,17 +33,16 @@ Half-Korean robotics student. I tinker with machine learning, building local AI 
 
 ## 🚀 Current Projects
 
-- **Emira** — A local AI VTuber system (voice, personality, memory and expressions). Custom models, offline-first.
-- **VoiceV1** — Local TTS pipeline using PyTorch and neural vocoders. Modular architecture for easy swapping of models.
-- **Other experiments** — prosody prediction, vocoder improvements, realtime audio pipelines.
-
+- **Emira** — A local AI VTuber system. More information [here](https://github.com/Zylto11/Emira-Public)
 ---
 
 ## 🌱 What I’m Learning
 
-- Mel spectrogram generators & GAN vocoders  
-- AI architectures and optimization
-- video editing (Davinci Resolve 12)
+-  3D printing
+-  Physical AI and robotics
+-  Agentic workflow optimization
+-  Artificial Intellegence architectures and optimizations
+-  AI Vtubers, streaming
 
 ---
 
@@ -54,4 +53,4 @@ Half-Korean robotics student. I tinker with machine learning, building local AI 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Zylto11&theme=transparent&layout=normal&count_private=true)
 
 ---
-*last updated on 2025 August 21st*
+*last updated on 2026 December 11th*
