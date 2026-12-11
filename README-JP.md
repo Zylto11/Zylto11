@@ -1,11 +1,12 @@
-<!-- README.md (pure Markdown) -->
+<!-- README-JP.md (pure Markdown) -->
+
 ![Banner](https://raw.githubusercontent.com/Zylto11/Zylto11/main/images/banner.jpg)
 
 # 👋 こんにちは、Zyltoです。
 
-韓国系アメリカ人のロボット工学専攻の学生です。機械学習、ローカルAIツール、音声システムの構築に取り組んでいます。主にPythonとC#でコーディングしています。
+韓国系ハーフのロボット工学を学ぶ学生です。機械学習に取り組みながら、ローカルAIツールや音声システムを作っています。主にPythonでコーディングしています。
 
---
+---
 
 ## ✨ 概要 / 連絡先
 
@@ -30,17 +31,17 @@
 
 ## 🚀 現在のプロジェクト
 
-- **Emira** — ローカルAI VTuberシステム（音声、パーソナリティ、記憶、表情）。カスタムモデル、オフラインファースト。
-- **VoiceV1** — PyTorchとニューラルボコーダーを使用したローカルTTSパイプライン。モデルを簡単に交換できるモジュール型アーキテクチャ。
-- **その他の実験** — 韻律予測、ボコーダーの改良、リアルタイムオーディオパイプライン。
+- **Emira** — ローカルAI VTuberシステム。詳細については[こちら](https://github.com/Zylto11/Emira-Public)をご覧ください。
 
 ---
 
 ## 🌱 学習内容
 
-- メルスペクトログラム生成器とGANボコーダー
-- AIアーキテクチャと最適化
-- 動画編集 (Davinci Resolve 12)
+- 3Dプリンティング
+- フィジカルAI・ロボティクス
+- エージェンティックワークフローの最適化
+- 人工知能（AI）アーキテクチャおよび最適化
+- AI VTuber・ストリーミング
 
 ---
 
@@ -51,5 +52,4 @@
 ![上位言語](https://github-readme-stats.vercel.app/api/top-langs/?username=Zylto11&theme=transparent&layout=normal&count_private=true)
 
 ---
-注：日本語翻訳はGoogle Translate [translate.google.co.jp] を利用しています。
-*最終更新日：2025年8月21日*
+*最終更新日：2026年12月11日*
