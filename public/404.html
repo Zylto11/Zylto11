@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — zyltoai.dev</title>
+  <meta name="description" content="Page not found on zyltoai.dev.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#08090e">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="intro-active" data-page="404">
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar reveal-after-intro">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="zyltoai.dev home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">zyltoai.dev</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/#projects" data-i18n="nav.projects">Projects</a>
+        <a href="/#skills" data-i18n="nav.skills">Skillsets</a>
+        <a href="/#contact" data-i18n="nav.contact">Contact</a>
+        <a href="/advice" data-i18n="nav.advice">Advice</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container container--narrow not-found-main">
+    <section class="hero hero--not-found" aria-labelledby="not-found-title">
+      <div class="sweep-stage" id="sweep-stage">
+        <div class="sweep-line sweep-line--eyebrow">
+          <div class="sweep-mask">
+            <span class="eyebrow mono" data-i18n="notFound.eyebrow">zyltoai.dev · error 404</span>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+
+        <div class="sweep-line sweep-line--title">
+          <div class="sweep-mask">
+            <h1 id="not-found-title" class="hero-title" data-i18n="notFound.title">Page not found</h1>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <p class="hero-bio reveal-after-intro" data-i18n="notFound.desc">
+        The page you're looking for doesn't exist or may have moved.
+      </p>
+
+      <div class="hero-actions reveal-after-intro">
+        <a href="/" class="g-btn g-btn--primary">
+          <span aria-hidden="true">←</span>
+          <span data-i18n="notFound.back">Back to zyltoai.dev</span>
+        </a>
+        <a href="/advice" class="g-btn">
+          <span data-i18n="nav.advice">Advice</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Centered Accent Sub-Footer -->
+  <footer class="site-footer reveal-after-intro">
+    <div class="site-footer-inner">
+      <div class="footer-brand mono">zyltoai.dev</div>
+
+      <nav class="footer-links mono" aria-label="Footer links">
+        <a href="/" data-i18n="footer.links.home">Home</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/Emira-public/" data-i18n="footer.links.emira">Emira Public</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/advice" data-i18n="footer.links.advice">Advice</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/Zylto11" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer">Twitch</a>
+      </nav>
+
+      <div class="footer-email-row mono">
+        <span class="footer-email-label" data-i18n="contact.emailLabel">Email</span>
+        <span class="footer-sep" aria-hidden="true">—</span>
+        <span class="footer-email-addr">zylto@zyltoai.dev</span>
+        <button type="button" class="footer-copy-btn mono" data-copy-email="zylto@zyltoai.dev">
+          <span data-i18n="contact.copy">Copy</span>
+        </button>
+      </div>
+
+      <p class="footer-credit mono" data-i18n="footer.createdBy">Created by Zylto · December 2026</p>
+      <p class="footer-copy mono" data-i18n="footer.copyright">© 2026 Zylto. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

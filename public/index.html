@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zylto — zyltoai.dev</title>
+  <meta name="description" content="Zylto — robotics student building local AI tools, voice systems, and Emira.">
+  <meta name="theme-color" content="#08090e">
+  <link rel="canonical" href="https://zyltoai.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="zyltoai.dev">
+  <meta property="og:title" content="Zylto — zyltoai.dev">
+  <meta property="og:description" content="Robotics student tinkering with machine learning, building local AI tools, voice systems, and Emira.">
+  <meta property="og:url" content="https://zyltoai.dev/">
+  <meta property="og:image" content="https://zyltoai.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Zylto11">
+  <meta name="twitter:creator" content="@Zylto11">
+  <meta name="twitter:title" content="Zylto — zyltoai.dev">
+  <meta name="twitter:description" content="Robotics student tinkering with machine learning, building local AI tools, voice systems, and Emira.">
+  <meta name="twitter:image" content="https://zyltoai.dev/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="intro-active">
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar reveal-after-intro">
+    <div class="topbar-inner">
+      <a href="/" class="brand" aria-label="zyltoai.dev home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">zyltoai.dev</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skillsets</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="/advice" data-i18n="nav.advice">Advice</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero with Left-to-Right Luminous Sweep Reveal -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sweep-stage" id="sweep-stage">
+        <div class="sweep-line sweep-line--eyebrow">
+          <div class="sweep-mask">
+            <span class="eyebrow mono" data-i18n="hero.eyebrow">zyltoai.dev · robotics &amp; local ai</span>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+
+        <div class="sweep-line sweep-line--title">
+          <div class="sweep-mask">
+            <h1 id="hero-title" class="hero-title" data-i18n="hero.title">Hi — I'm Zylto</h1>
+          </div>
+          <span class="sweep-beam" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <p class="hero-bio reveal-after-intro" data-i18n="hero.bio">
+        Half-Korean robotics student. I tinker with machine learning, building local AI tools and voice systems. I code mainly in Python.
+      </p>
+
+      <div class="hero-actions reveal-after-intro">
+        <a href="#contact" class="g-btn g-btn--primary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+          <span data-i18n="actions.email">Email</span>
+        </a>
+
+        <a href="https://github.com/Zylto11" target="_blank" rel="noopener noreferrer" class="g-btn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+            <path d="M9 18c-4.51 2-5-2-7-2"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer" class="g-btn">
+          <svg class="icon icon--fill" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+          <span>@Zylto11</span>
+        </a>
+
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer" class="g-btn">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 2H3v16h5v4l4-4h5l4-4V2z"/>
+            <path d="M11 11V7"/>
+            <path d="M16 11V7"/>
+          </svg>
+          <span>Twitch</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal-after-intro" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <span class="section-index mono">01</span>
+        <h2 id="projects-heading" class="section-title" data-i18n="projects.heading">Current Projects</h2>
+      </div>
+
+      <article class="g-card project-card">
+        <div class="project-top">
+          <div class="project-title-group">
+            <h3 class="project-name">Emira</h3>
+            <span class="g-tag mono" data-i18n="projects.emira.tag">Local AI VTuber</span>
+          </div>
+          <div class="project-actions">
+            <a href="/Emira-public/" class="g-btn g-btn--compact g-btn--primary">
+              <span data-i18n="projects.emira.pageCta">Open page &amp; docs</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="https://github.com/Zylto11/Emira-Public" target="_blank" rel="noopener noreferrer" class="g-btn g-btn--compact">
+              <span data-i18n="projects.emira.cta">GitHub</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"/>
+                <path d="M7 7h10v10"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <p class="project-desc" data-i18n="projects.emira.desc">
+          A local AI VTuber system. More information is available in the public repository.
+        </p>
+        <div class="project-meta mono">
+          <span>zyltoai.dev/Emira-public · github.com/Zylto11/Emira-Public</span>
+        </div>
+      </article>
+    </section>
+
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <!-- Skillsets and Focus -->
+    <section id="skills" class="section reveal-after-intro" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <span class="section-index mono">02</span>
+        <h2 id="skills-heading" class="section-title" data-i18n="skills.heading">Skillsets and Focus</h2>
+      </div>
+
+      <div class="skills-stack">
+        <div class="subsection-label mono" data-i18n="skills.stackTitle">Skillsets</div>
+        <div class="skill-cards-grid">
+          <!-- Python -->
+          <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11.914 0C5.82 0 6.2 2.656 6.2 2.656l.007 2.752h5.814v.826H3.9S0 5.789 0 11.969c0 6.18 3.403 5.96 3.403 5.96h2.03v-2.867s-.109-3.42 3.35-3.42h5.766s3.24.052 3.24-3.148V3.202S18.28 0 11.914 0zM8.708 1.85a1.045 1.045 0 1 1 0 2.09 1.045 1.045 0 0 1 0-2.09z"/>
+                  <path opacity="0.72" d="M12.087 24c6.094 0 5.714-2.656 5.714-2.656l-.007-2.752H11.98v-.826h8.12s3.9.445 3.9-5.735c0-6.18-3.403-5.96-3.403-5.96h-2.03v2.867s.109 3.42-3.35 3.42H9.451s-3.24-.052-3.24 3.148v5.292S5.72 24 12.087 24zm3.205-1.85a1.045 1.045 0 1 1 0-2.09 1.045 1.045 0 0 1 0 2.09z"/>
+                </svg>
+              </span>
+              <span class="skill-name">Python</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.python">
+              High-level, general-purpose programming language focused on readability and rapid development.
+            </p>
+          </a>
+
+          <!-- PyTorch -->
+          <a href="https://pytorch.org/" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.005 0L4.952 7.053a9.865 9.865 0 0 0 0 14.022 9.866 9.866 0 0 0 14.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.582-.665V0zm3.568 3.899a1.327 1.327 0 1 0 0 2.654 1.327 1.327 0 0 0 0-2.654z"/>
+                </svg>
+              </span>
+              <span class="skill-name">PyTorch</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.pytorch">
+              Open-source machine learning framework for GPU-accelerated tensor computing and deep neural networks.
+            </p>
+          </a>
+
+          <!-- NVIDIA NeMo -->
+          <a href="https://developer.nvidia.com/nemo" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z"/>
+                </svg>
+              </span>
+              <span class="skill-name">NVIDIA NeMo</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.nemo">
+              End-to-end framework for building, customizing, and deploying speech, language, and multimodal AI models.
+            </p>
+          </a>
+
+          <!-- NLTK -->
+          <a href="https://www.nltk.org/" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+                  <path d="M9 7h6"/>
+                  <path d="M9 11h4"/>
+                </svg>
+              </span>
+              <span class="skill-name">NLTK</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.nltk">
+              Natural Language Toolkit — open-source Python platform for symbolic and statistical natural language processing.
+            </p>
+          </a>
+
+          <!-- Hugging Face Datasets -->
+          <a href="https://huggingface.co/docs/datasets/" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="11.5" r="8.25"/>
+                  <circle cx="9.2" cy="10.2" r="1" fill="currentColor" stroke="none"/>
+                  <circle cx="14.8" cy="10.2" r="1" fill="currentColor" stroke="none"/>
+                  <path d="M8.8 13.8a3.8 3.8 0 0 0 6.4 0"/>
+                  <path d="M4.2 15.2c-.8 1.5-.3 3.4 1.2 4.1 1.4.7 3 .2 3.8-1.1"/>
+                  <path d="M19.8 15.2c.8 1.5.3 3.4-1.2 4.1-1.4.7-3 .2-3.8-1.1"/>
+                </svg>
+              </span>
+              <span class="skill-name">Hugging Face Datasets</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.hfDatasets">
+              Open-source library and Hub ecosystem for curating, processing, and streaming machine learning datasets.
+            </p>
+          </a>
+
+          <!-- VTube Studio API (Live2D) -->
+          <a href="https://github.com/DenchiSoft/VTubeStudio" target="_blank" rel="noopener noreferrer" class="g-card skill-card">
+            <div class="skill-card-head">
+              <span class="skill-logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="3"/>
+                  <path d="M8 21h8"/>
+                  <path d="M12 18v3"/>
+                  <path d="M9.5 10.5l2.5 3 2.5-3"/>
+                  <circle cx="9" cy="8.5" r="0.8" fill="currentColor" stroke="none"/>
+                  <circle cx="15" cy="8.5" r="0.8" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <span class="skill-name">VTube Studio API</span>
+              <span class="skill-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="skill-desc" data-i18n="skills.items.vtubeStudio">
+              Live2D VTuber application and WebSocket plugin API for real-time avatar tracking, parameters, and expression control.
+            </p>
+          </a>
+        </div>
+
+        <div class="g-card panel learning-panel">
+          <h3 class="panel-title" data-i18n="skills.learningTitle">What I'm Learning</h3>
+          <ul class="focus-list" id="learning-list">
+            <li>3D printing</li>
+            <li>Physical AI and robotics</li>
+            <li>Agentic workflow optimization</li>
+            <li>Artificial intelligence architectures and optimizations</li>
+            <li>AI VTubers, streaming</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider reveal-after-intro" aria-hidden="true"></div>
+
+    <!-- Official Contacts & Socials -->
+    <section id="contact" class="section reveal-after-intro" aria-labelledby="contact-heading">
+      <div class="section-header">
+        <span class="section-index mono">03</span>
+        <h2 id="contact-heading" class="section-title" data-i18n="contact.heading">Official Contacts &amp; Socials</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="g-card contact-row">
+          <div class="contact-info">
+            <span class="contact-label mono" data-i18n="contact.emailLabel">Email</span>
+            <span class="contact-value mono">zylto@zyltoai.dev</span>
+          </div>
+          <div class="contact-actions">
+            <button type="button" class="g-btn g-btn--compact" id="copy-email-btn" data-copy-email="zylto@zyltoai.dev">
+              <span data-i18n="contact.copy">Copy</span>
+            </button>
+          </div>
+        </div>
+
+        <a href="https://github.com/Zylto11" target="_blank" rel="noopener noreferrer" class="g-card contact-row contact-row--link">
+          <div class="contact-info">
+            <span class="contact-label mono">GitHub</span>
+            <span class="contact-value mono">github.com/Zylto11</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer" class="g-card contact-row contact-row--link">
+          <div class="contact-info">
+            <span class="contact-label mono" data-i18n="contact.xLabel">X (Twitter)</span>
+            <span class="contact-value mono">@Zylto11</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer" class="g-card contact-row contact-row--link">
+          <div class="contact-info">
+            <span class="contact-label mono" data-i18n="contact.twitchLabel">Twitch</span>
+            <span class="contact-value mono">twitch.tv/zylto11</span>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Centered Accent Sub-Footer (inspired by vedal.ai) -->
+  <footer class="site-footer reveal-after-intro">
+    <div class="site-footer-inner">
+      <div class="footer-brand mono">zyltoai.dev</div>
+
+      <nav class="footer-links mono" aria-label="Footer links">
+        <a href="/Emira-public/" data-i18n="footer.links.emira">Emira Public</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/advice" data-i18n="footer.links.advice">Advice</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/Zylto11" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.twitch.tv/zylto11" target="_blank" rel="noopener noreferrer">Twitch</a>
+      </nav>
+
+      <div class="footer-email-row mono">
+        <span class="footer-email-label" data-i18n="contact.emailLabel">Email</span>
+        <span class="footer-sep" aria-hidden="true">—</span>
+        <span class="footer-email-addr">zylto@zyltoai.dev</span>
+        <button type="button" class="footer-copy-btn mono" data-copy-email="zylto@zyltoai.dev">
+          <span data-i18n="contact.copy">Copy</span>
+        </button>
+      </div>
+
+      <p class="footer-credit mono" data-i18n="footer.createdBy">Created by Zylto · December 2026</p>
+      <p class="footer-copy mono" data-i18n="footer.copyright">© 2026 Zylto. All rights reserved.</p>
+
+      <div class="footer-utility">
+        <span class="mono footer-updated" data-i18n="footer.updated">Last updated: December 11, 2026</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" class="replay-btn mono" id="replay-intro-btn" data-i18n="footer.replay">
+          Replay intro
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
