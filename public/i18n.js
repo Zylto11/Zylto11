@@ -54,7 +54,6 @@ export const TRANSLATIONS = {
       twitchLabel: "Twitch",
       copy: "Copy",
       copied: "Copied",
-      open: "Send",
     },
     advice: {
       back: "Back to zyltoai.dev",
@@ -97,7 +96,6 @@ export const TRANSLATIONS = {
         home: "Home",
         emira: "Emira Public",
         advice: "Advice",
-        email: "Email",
       },
       createdBy: "Created by Zylto · December 2026",
       copyright: "© 2026 Zylto. All rights reserved.",
@@ -107,7 +105,7 @@ export const TRANSLATIONS = {
   },
 
   zh: {
-    htmlLang: "zh-CN",
+    htmlLang: "zh-Hans",
     pageTitle: "Zylto — zyltoai.dev",
     advicePageTitle: "建议 — zyltoai.dev",
     notFoundPageTitle: "404 — zyltoai.dev",
@@ -161,7 +159,6 @@ export const TRANSLATIONS = {
       twitchLabel: "Twitch",
       copy: "复制",
       copied: "已复制",
-      open: "发邮件",
     },
     advice: {
       back: "返回 zyltoai.dev",
@@ -204,7 +201,6 @@ export const TRANSLATIONS = {
         home: "首页",
         emira: "Emira Public",
         advice: "建议",
-        email: "邮箱",
       },
       createdBy: "由 Zylto 创建 · 2026年12月",
       copyright: "© 2026 Zylto. 保留所有权利。",
@@ -268,7 +264,6 @@ export const TRANSLATIONS = {
       twitchLabel: "Twitch",
       copy: "コピー",
       copied: "コピー済み",
-      open: "送信",
     },
     advice: {
       back: "zyltoai.dev に戻る",
@@ -311,7 +306,6 @@ export const TRANSLATIONS = {
         home: "ホーム",
         emira: "Emira Public",
         advice: "アドバイス",
-        email: "メール",
       },
       createdBy: "作成: Zylto · 2026年12月",
       copyright: "© 2026 Zylto. All rights reserved.",
@@ -375,7 +369,6 @@ export const TRANSLATIONS = {
       twitchLabel: "트위치",
       copy: "복사",
       copied: "복사됨",
-      open: "보내기",
     },
     advice: {
       back: "zyltoai.dev로 돌아가기",
@@ -418,7 +411,6 @@ export const TRANSLATIONS = {
         home: "홈",
         emira: "Emira Public",
         advice: "조언",
-        email: "이메일",
       },
       createdBy: "제작: Zylto · 2026년 12월",
       copyright: "© 2026 Zylto. All rights reserved.",

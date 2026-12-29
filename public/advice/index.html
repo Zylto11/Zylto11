@@ -8,7 +8,9 @@
   <meta name="theme-color" content="#08090e">
   <link rel="canonical" href="https://zyltoai.dev/advice">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="zyltoai.dev">
   <meta property="og:title" content="Advice — zyltoai.dev">
   <meta property="og:description" content="Personal notes and advice from Zylto on coding, robotics, and local AI.">
@@ -26,9 +28,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body class="intro-active" data-page="advice">
   <div class="ambient" aria-hidden="true"></div>
+  <a href="#top" class="skip-link">Skip to content</a>
 
   <header class="topbar reveal-after-intro">
     <div class="topbar-inner">
@@ -41,7 +45,7 @@
         <a href="/#projects" data-i18n="nav.projects">Projects</a>
         <a href="/#skills" data-i18n="nav.skills">Skillsets</a>
         <a href="/#contact" data-i18n="nav.contact">Contact</a>
-        <a href="/advice" class="is-current" data-i18n="nav.advice">Advice</a>
+        <a href="/advice" class="is-current" aria-current="page" data-i18n="nav.advice">Advice</a>
       </nav>
 
       <div class="lang-switcher" role="group" aria-label="Language selector">
@@ -151,6 +155,8 @@
         <span class="footer-sep" aria-hidden="true">·</span>
         <a href="/Emira-public/" data-i18n="footer.links.emira">Emira Public</a>
         <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="/advice" data-i18n="footer.links.advice">Advice</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
         <a href="https://github.com/Zylto11" target="_blank" rel="noopener noreferrer">GitHub</a>
         <span class="footer-sep" aria-hidden="true">·</span>
         <a href="https://x.com/Zylto11" target="_blank" rel="noopener noreferrer">X</a>
@@ -172,6 +178,7 @@
     </div>
   </footer>
 
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
   <script type="module" src="/main.js"></script>
 </body>
 </html>

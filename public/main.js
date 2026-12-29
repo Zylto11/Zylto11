@@ -127,6 +127,7 @@ function runIntroSweep({ keepTopbar = false } = {}) {
 }
 
 function bindPointerHighlights() {
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
   const interactive = document.querySelectorAll(".g-btn, .g-card");
   interactive.forEach((el) => {
     el.addEventListener("pointermove", (event) => {
@@ -162,6 +163,13 @@ function bindCopyEmail() {
       }
 
       labelEl.textContent = dict.contact.copied;
+      const announcer = document.getElementById("live-announcer");
+      if (announcer) {
+        announcer.textContent = "";
+        window.requestAnimationFrame(() => {
+          announcer.textContent = `${dict.contact.copied}: ${email}`;
+        });
+      }
       if (resetTimer) window.clearTimeout(resetTimer);
       resetTimer = window.setTimeout(() => {
         const latestDict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
@@ -196,7 +204,8 @@ function init() {
   const replayBtn = document.getElementById("replay-intro-btn");
   if (replayBtn) {
     replayBtn.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reducedMotion ? "auto" : "smooth" });
       window.setTimeout(() => runIntroSweep({ keepTopbar: false }), 220);
     });
   }

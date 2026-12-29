@@ -1,0 +1,13 @@
+body.intro-active .reveal-after-intro {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+body.intro-active .sweep-mask {
+  animation: none !important;
+  clip-path: none !important;
+}
+
+.sweep-beam {
+  display: none !important;
+}

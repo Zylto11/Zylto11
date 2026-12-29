@@ -8,7 +8,9 @@
   <meta name="theme-color" content="#08090e">
   <link rel="canonical" href="https://zyltoai.dev/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="zyltoai.dev">
   <meta property="og:title" content="Zylto — zyltoai.dev">
   <meta property="og:description" content="Robotics student tinkering with machine learning, building local AI tools, voice systems, and Emira.">
@@ -26,9 +28,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <noscript><link rel="stylesheet" href="/noscript.css"></noscript>
 </head>
 <body class="intro-active">
   <div class="ambient" aria-hidden="true"></div>
+  <a href="#top" class="skip-link">Skip to content</a>
 
   <header class="topbar reveal-after-intro">
     <div class="topbar-inner">
@@ -144,7 +148,7 @@
           </div>
         </div>
         <p class="project-desc" data-i18n="projects.emira.desc">
-          A local AI VTuber system. More information is available in the public repository.
+          A local AI VTuber system. Explore the project overview, docs, FAQ, and policies.
         </p>
         <div class="project-meta mono">
           <span>zyltoai.dev/Emira-public · github.com/Zylto11/Emira-Public</span>
@@ -342,6 +346,8 @@
       <div class="footer-brand mono">zyltoai.dev</div>
 
       <nav class="footer-links mono" aria-label="Footer links">
+        <a href="/" data-i18n="footer.links.home">Home</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
         <a href="/Emira-public/" data-i18n="footer.links.emira">Emira Public</a>
         <span class="footer-sep" aria-hidden="true">·</span>
         <a href="/advice" data-i18n="footer.links.advice">Advice</a>
@@ -375,6 +381,7 @@
     </div>
   </footer>
 
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
   <script type="module" src="/main.js"></script>
 </body>
 </html>
