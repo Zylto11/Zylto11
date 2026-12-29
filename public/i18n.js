@@ -70,7 +70,7 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "I want to start doing robotics and get into AI. Where do I start?",
-          body: "I think the most important thing you need before you start your journey is a clear goal or some sort of motivation to keep making. I personally don't think it is a good idea to do anything AI or robotics related if you don't love it.",
+          body: "I think the most important thing you need before you start your journey is a clear goal or some sort of motivation to keep making. I personally don't think it is a good idea to do anything AI or robotics related if you don't love it first.",
         },
         programming: {
           heading: "How can I pick up programming or start \"vibe-coding\"?",
@@ -177,7 +177,7 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "我想开始做机器人并入门 AI，该从哪里开始？",
-          body: "我认为在开启这段旅程之前，最重要的东西是一个清晰的目标，或者某种能让你持续创造下去的动力。我个人不太建议在不热爱的情况下硬着头皮去做 AI 或机器人相关的内容。",
+          body: "我认为在开启这段旅程之前，最重要的东西是一个清晰的目标，或者某种能让你持续创造下去的动力。我个人不太建议在你还没真正热爱它之前，就去硬着头皮做 AI 或机器人相关的内容。",
         },
         programming: {
           heading: "如何学习编程或开始“vibe-coding”？",
@@ -284,7 +284,7 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "ロボティクスやAIを始めたいのですが、何から始めればいいですか？",
-          body: "始める前に一番大切なのは明確な目標や、作り続けるためのモチベーションだと思います。個人的には、本当に好きでもないのにAIやロボティクスに取り組むのはあまりおすすめしません。",
+          body: "始める前に一番大切なのは明確な目標や、作り続けるためのモチベーションだと思います。個人的には、まず本当に好きにならないうちにAIやロボティクスに取り組むのはあまりおすすめしません。",
         },
         programming: {
           heading: "プログラミングや「バイブコーディング」はどう始めればいいですか？",
@@ -391,7 +391,7 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "로보틱스와 AI를 시작하고 싶은데, 어디서부터 시작해야 할까요?",
-          body: "여정을 시작하기 전에 가장 중요한 건 명확한 목표나 계속 만들어 나갈 수 있는 동기라고 생각해요. 개인적으로는 AI나 로보틱스를 정말 좋아하지 않는다면 억지로 시작하는 건 좋은 선택이 아니라고 봅니다.",
+          body: "여정을 시작하기 전에 가장 중요한 건 명확한 목표나 계속 만들어 나갈 수 있는 동기라고 생각해요. 개인적으로는 먼저 정말 좋아하지 않는다면 AI나 로보틱스를 시작하는 건 좋은 선택이 아니라고 봅니다.",
         },
         programming: {
           heading: "프로그래밍이나 '바이브 코딩'은 어떻게 시작하면 좋을까요?",
