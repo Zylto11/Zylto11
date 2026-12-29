@@ -986,6 +986,18 @@ body.intro-settled .reveal-after-intro {
   line-height: 1.7;
 }
 
+.advice-closing {
+  margin: 1.75rem 0 0;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  background: linear-gradient(95deg, var(--c-periwinkle) 0%, var(--c-lavender) 50%, var(--c-lilac) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 /* =========================================================
    Centered Minimalist Accent Sub-Footer (vedal.ai reference)
    ========================================================= */

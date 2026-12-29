@@ -62,26 +62,27 @@ export const TRANSLATIONS = {
       title: "Advice",
       noteLabel: "Note",
       noteText: "This page is a personal advice page inspired by vedal.ai/advice.",
+      closing: "Good Luck!",
       sections: {
         intro: {
           heading: "Introduction",
-          body: "Hi, I'm Zylto. Well at least, that is the username I go by online. I don't think I am qualified to give this but if you still want it, then I hope this page helped. I will try my best to answer any specific questions. My email is down below.",
+          body: "Hi, I'm Zylto. Well at least, that is the username I go by online. I don't think I am qualified to give this, but if you still want it, then I hope this page helps. I will try my best to answer any specific questions. My email is down below.",
         },
         ai: {
           heading: "I want to start doing robotics and get into AI. Where do I start?",
-          body: "Well, I think there are a lot more capable and respectable people than me to give advice on this really... but I think the most important thing you need before you start your journey would be a clear goal or some sort of motivation to keep making. I personally don't think it is a good idea to really do anything AI or robotics related if you don't love it.",
+          body: "I think the most important thing you need before you start your journey is a clear goal or some sort of motivation to keep making. I personally don't think it is a good idea to do anything AI or robotics related if you don't love it.",
         },
         programming: {
           heading: "How can I pick up programming or start \"vibe-coding\"?",
-          body: "Well first, the AI industry changes really quickly, and the info here may not be the most up to date, so I recommend checking out a guide first! Now I definitely cannot speak for everyone, but learning a skill like programming in any language does take effort. If you want to start programming in this day and age, I applaud your bravery. I personally started coding around 2019, with languages like Python and JavaScript. Even for those who don't want to program but still want to realize your ideas, learning some basic syntax and terminology is still very useful. I was primarily self-taught by learning from YouTube tutorials, books, and AI, and struggled a lot in my early years. But as I grew more experienced, I could start making my own projects, small at first, then bigger. For the record, Project-Emira is the biggest and longest-running project I have ever worked on, solo.",
+          body: "Well first, the AI industry changes really quickly, and the info here may not be the most up to date, so I recommend checking out a guide first! Now I definitely cannot speak for everyone, but learning a skill like programming in any language does take effort. If you want to start programming in this day and age, I applaud your bravery. I personally started coding around 2019, with languages like Python and JavaScript. Even for those who don't want to program but still want to realize your ideas, learning some basic syntax and terminology is still very useful. I was primarily self-taught by learning from YouTube tutorials, books, and AI, and struggled a lot in my early years. But as I grew more experienced, I could start making my own projects, small at first, then bigger. For the record, Project Emira is the biggest and longest-running project I have ever worked on, solo.",
         },
         start: {
           heading: "How do I make an AI VTuber or character like Emira?",
-          body: "I can't give an exact tutorial because I want to achieve a goal of mine that cannot be achieved if I open-source this project or give technical details. I don't mean to imply that open-source projects are bad — it's just that making a project open-source requires so much more effort that I don't really like doing it, especially since I am the only developer. I don't endorse or promote any open-source AI VTuber projects, so I recommend searching on GitHub or asking an AI like Gemini or ChatGPT for more information.",
+          body: "I can't give an exact tutorial because I want to achieve a goal of mine that cannot be achieved if I open-source this project or give technical details. I don't mean to imply that open-source projects are bad — maintaining it as an open-source project just takes more time and effort than I can spare as a solo developer. I don't personally vouch for specific open-source AI VTuber repos, so I'd recommend browsing GitHub or asking an AI like Gemini or ChatGPT to find one that fits your setup.",
         },
         begin: {
           heading: "So..., where do I begin?",
-          body: "If you want to make an AI VTuber as your first project, I don't recommend it, because it's unsuitable for a first project. A first project should ideally be simple but something fun, usually around 200 to 2,000 lines of code depending on the language. I don't know how many lines of code (used at runtime) Emira has, but the last time I checked it was over 300,000 in late 2026. AI agents can certainly do a lot, but I doubt they can make an entire project in a single perfect prompt. If you have done a few projects before already, I think you should watch a tutorial first, then develop your idea from there.",
+          body: "If you want to make an AI VTuber as your first project, I wouldn't recommend it — there are a lot of moving parts to juggle at once. A first project should ideally be simple but something fun, usually around 200 to 2,000 lines of code depending on the language. I don't know how many lines of code (used at runtime) Emira has, but the last time I checked it was hundreds of thousands of lines of code in late 2026. AI agents can certainly do a lot, but I doubt they can make an entire project in a single perfect prompt. If you have done a few projects before already, I think you should watch a tutorial first, then develop your idea from there.",
         },
       },
     },
@@ -168,6 +169,7 @@ export const TRANSLATIONS = {
       title: "建议",
       noteLabel: "说明",
       noteText: "本页面参考 vedal.ai/advice 风格建立，仅代表我个人的经验与建议。",
+      closing: "祝你好运！",
       sections: {
         intro: {
           heading: "前言",
@@ -175,19 +177,19 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "我想开始做机器人并入门 AI，该从哪里开始？",
-          body: "说实话，比我更有能力、更值得敬佩并且更适合给建议的人还有很多……但我认为在开启这段旅程之前，最重要的东西是一个清晰的目标，或者某种能让你持续创造下去的动力。我个人不太建议在不热爱的情况下硬着头皮去做 AI 或机器人相关的内容。",
+          body: "我认为在开启这段旅程之前，最重要的东西是一个清晰的目标，或者某种能让你持续创造下去的动力。我个人不太建议在不热爱的情况下硬着头皮去做 AI 或机器人相关的内容。",
         },
         programming: {
           heading: "如何学习编程或开始“vibe-coding”？",
-          body: "首先，AI 行业变化极快，这里的信息未必是最新的，所以建议你先找一份最新的指南看看！当然我无法代表所有人，但学习任何一门编程语言都需要付出努力。如果你在如今这个时代依然决定开始学编程，我佩服你的勇气。我个人大约从 2019 年开始写代码，最早接触的是 Python 和 JavaScript。即使你不打算深入编程，只是想把脑海里的想法实现出来，学一点基础语法和术语依然非常有用。我主要是通过 YouTube 教程、书籍和 AI 自学的，早期也踩过很多坑。但随着经验积累，我开始做自己的项目——从小的做起，再越做越大。顺带一提，Project-Emira 是我独自做过规模最大、投入时间最长的项目。",
+          body: "首先，AI 行业变化极快，这里的信息未必是最新的，所以建议你先找一份最新的指南看看！当然我无法代表所有人，但学习任何一门编程语言都需要付出努力。如果你在如今这个时代依然决定开始学编程，我佩服你的勇气。我个人大约从 2019 年开始写代码，最早接触的是 Python 和 JavaScript。即使你不打算深入编程，只是想把脑海里的想法实现出来，学一点基础语法和术语依然非常有用。我主要是通过 YouTube 教程、书籍和 AI 自学的，早期也踩过很多坑。但随着经验积累，我开始做自己的项目——从小的做起，再越做越大。顺带一提，Project Emira 是我独自做过规模最大、投入时间最长的项目。",
         },
         start: {
           heading: "如何制作一个像 Emira 一样的 AI VTuber 或角色？",
-          body: "我无法提供确切的教程，因为我有一个想要实现的目标，而如果我把这个项目开源或公开技术细节，这个目标就无法实现。我并不是说开源项目不好，只是把项目做成开源需要投入多得多的精力，我不太喜欢那样做，更何况我只是独自一人开发。我也不背书或推广任何开源 AI VTuber 项目，建议你去 GitHub 上搜索，或者直接问 Gemini、ChatGPT 这样的 AI 获取更多信息。",
+          body: "我无法提供确切的教程，因为我有一个想要实现的目标，而如果我把这个项目开源或公开技术细节，这个目标就无法实现。我并不是说开源项目不好——只是作为独自一人的开发者，把项目当成开源项目来维护需要投入比我能抽出的更多时间和精力。我本人也不为特定的开源 AI VTuber 仓库背书，建议你去 GitHub 浏览，或者问 Gemini、ChatGPT 这样的 AI 来找一个适合你环境的项目。",
         },
         begin: {
           heading: "那么……我到底该从哪里开始？",
-          body: "如果你想把做一个 AI VTuber 当成自己的第一个项目，我并不推荐，因为它不适合作为入门项目。第一个项目最好简单又有趣，代码量通常在 200 到 2000 行左右，具体取决于所使用的语言。我不知道 Emira 在运行时实际用到的代码有多少行，但 2026 年底我上次统计时已经超过 30 万行了。AI 智能体确实能做很多事，但我怀疑它们能否靠一条完美的提示词就做出整个项目。如果你之前已经做过几个小项目，我建议先看一份教程，再顺着它去发展你自己的想法。",
+          body: "如果你想把做一个 AI VTuber 当成自己的第一个项目，我并不推荐——需要同时兼顾的环节太多了。第一个项目最好简单又有趣，代码量通常在 200 到 2000 行左右，具体取决于所使用的语言。我不知道 Emira 在运行时实际用到的代码有多少行，但 2026 年底我上次统计时已经有几十万行了。AI 智能体确实能做很多事，但我怀疑它们能否靠一条完美的提示词就做出整个项目。如果你之前已经做过几个小项目，我建议先看一份教程，再顺着它去发展你自己的想法。",
         },
       },
     },
@@ -274,6 +276,7 @@ export const TRANSLATIONS = {
       title: "アドバイス",
       noteLabel: "メモ",
       noteText: "このページは vedal.ai/advice にインスパイアされた個人的なアドバイスページです。",
+      closing: "頑張ってください！",
       sections: {
         intro: {
           heading: "はじめに",
@@ -281,19 +284,19 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "ロボティクスやAIを始めたいのですが、何から始めればいいですか？",
-          body: "正直なところ、自分よりもずっと優秀で尊敬できる人たちがたくさんいます……それでも、始める前に一番大切なのは明確な目標や、作り続けるためのモチベーションだと思います。個人的には、本当に好きでもないのにAIやロボティクスに取り組むのはあまりおすすめしません。",
+          body: "始める前に一番大切なのは明確な目標や、作り続けるためのモチベーションだと思います。個人的には、本当に好きでもないのにAIやロボティクスに取り組むのはあまりおすすめしません。",
         },
         programming: {
           heading: "プログラミングや「バイブコーディング」はどう始めればいいですか？",
-          body: "まず最初に、AI業界は変化がとても速いので、ここに書いてあることも最新ではないかもしれません。まずは最新のガイドを調べてみることをおすすめします！もちろん全員に当てはまるわけではありませんが、どの言語であれプログラミングを身につけるには努力が必要です。今の時代にプログラミングを始めようとするなら、その挑戦心は素晴らしいと思います。自分自身は2019年頃にPythonやJavaScriptなどからコードを書き始めました。本格的にプログラムを書きたくなくても、頭の中のアイデアを形にしたいなら、基本的な構文や用語を知っておくだけでも非常に役立ちます。自分は主にYouTubeのチュートリアルや書籍、AIを使って独学し、最初の数年はかなり苦労しました。それでも経験を積むうちに、最初は小さなものから、徐々に大きな自分のプロジェクトを作れるようになりました。ちなみに、Project-Emiraは自分が個人で取り組んできた中で最大かつ最長のプロジェクトです。",
+          body: "まず最初に、AI業界は変化がとても速いので、ここに書いてあることも最新ではないかもしれません。まずは最新のガイドを調べてみることをおすすめします！もちろん全員に当てはまるわけではありませんが、どの言語であれプログラミングを身につけるには努力が必要です。今の時代にプログラミングを始めようとするなら、その挑戦心は素晴らしいと思います。自分自身は2019年頃にPythonやJavaScriptなどからコードを書き始めました。本格的にプログラムを書きたくなくても、頭の中のアイデアを形にしたいなら、基本的な構文や用語を知っておくだけでも非常に役立ちます。自分は主にYouTubeのチュートリアルや書籍、AIを使って独学し、最初の数年はかなり苦労しました。それでも経験を積むうちに、最初は小さなものから、徐々に大きな自分のプロジェクトを作れるようになりました。ちなみに、Project Emiraは自分が個人で取り組んできた中で最大かつ最長のプロジェクトです。",
         },
         start: {
           heading: "EmiraのようなAI VTuberやキャラクターはどう作ればいいですか？",
-          body: "具体的なチュートリアルはお伝えできません。このプロジェクトをオープンソース化したり技術的な詳細を公開したりすると達成できなくなってしまう目標が自分にあるからです。オープンソースが悪いと言いたいわけではありませんが、オープンソースとして維持するには膨大な労力がかかりますし、一人で開発している身としてはそこまで手が回りません。特定のオープンソースAI VTuberプロジェクトを推奨・宣伝することもしていないので、GitHubで検索するか、GeminiやChatGPTなどのAIに聞いて情報を集めることをおすすめします。",
+          body: "具体的なチュートリアルはお伝えできません。このプロジェクトをオープンソース化したり技術的な詳細を公開したりすると達成できなくなってしまう目標が自分にあるからです。オープンソースが悪いと言いたいわけではありませんが、個人開発者としてオープンソースプロジェクトを維持するには、自分が割ける以上の時間と労力がかかってしまいます。特定のオープンソースAI VTuberリポジトリを個別に推奨することはしていないので、GitHubを探したり、GeminiやChatGPTなどのAIに相談して自分の環境に合うものを見つけてみてください。",
         },
         begin: {
           heading: "それで……結局どこから始めればいいの？",
-          body: "もし最初のプロジェクトとしてAI VTuberを作りたいなら、初心者向けではないのでおすすめしません。最初のプロジェクトはシンプルで楽しいもの、言語にもよりますがだいたい200〜2,000行程度のコードに収まる規模が理想的です。Emiraのランタイムで使われている正確な行数は分かりませんが、2026年後半に最後に確認した時点で30万行を超えていました。AIエージェントは確かに多くのことができますが、たった1回の完璧なプロンプトでプロジェクト全体を作り上げられるとは思いません。すでにいくつかプロジェクトを作った経験があるなら、まずはチュートリアルを見て、そこから自分のアイデアを広げていくのがいいと思います。",
+          body: "最初のプロジェクトとしてAI VTuberを作るのはおすすめしません。同時に扱うべき要素がとても多いからです。最初のプロジェクトはシンプルで楽しいもの、言語にもよりますがだいたい200〜2,000行程度のコードに収まる規模が理想的です。Emiraのランタイムで使われている正確な行数は分かりませんが、2026年後半に最後に確認した時点で数十万行のコードになっていました。AIエージェントは確かに多くのことができますが、たった1回の完璧なプロンプトでプロジェクト全体を作り上げられるとは思いません。すでにいくつかプロジェクトを作った経験があるなら、まずはチュートリアルを見て、そこから自分のアイデアを広げていくのがいいと思います。",
         },
       },
     },
@@ -380,6 +383,7 @@ export const TRANSLATIONS = {
       title: "조언",
       noteLabel: "참고",
       noteText: "이 페이지는 vedal.ai/advice에서 영감을 받은 개인 조언 페이지입니다.",
+      closing: "행운을 빕니다!",
       sections: {
         intro: {
           heading: "소개",
@@ -387,19 +391,19 @@ export const TRANSLATIONS = {
         },
         ai: {
           heading: "로보틱스와 AI를 시작하고 싶은데, 어디서부터 시작해야 할까요?",
-          body: "솔직히 이 분야에 대해 조언해 줄 수 있는 저보다 훨씬 유능하고 존경받을 만한 분들이 정말 많습니다… 그래도 여정을 시작하기 전에 가장 중요한 건 명확한 목표나 계속 만들어 나갈 수 있는 동기라고 생각해요. 개인적으로는 AI나 로보틱스를 정말 좋아하지 않는다면 억지로 시작하는 건 좋은 선택이 아니라고 봅니다.",
+          body: "여정을 시작하기 전에 가장 중요한 건 명확한 목표나 계속 만들어 나갈 수 있는 동기라고 생각해요. 개인적으로는 AI나 로보틱스를 정말 좋아하지 않는다면 억지로 시작하는 건 좋은 선택이 아니라고 봅니다.",
         },
         programming: {
           heading: "프로그래밍이나 '바이브 코딩'은 어떻게 시작하면 좋을까요?",
-          body: "먼저 AI 업계는 정말 빠르게 변하기 때문에 여기 적힌 정보가 최신이 아닐 수 있습니다. 최신 가이드부터 먼저 찾아보시는 걸 추천해요! 물론 모두를 대변할 수는 없지만, 어떤 언어든 프로그래밍이라는 기술을 익히는 데는 노력이 필요합니다. 요즘 같은 시대에 프로그래밍을 시작하려 하신다면 그 용기에 박수를 보냅니다. 저는 2019년쯤 Python과 JavaScript 같은 언어로 코딩을 시작했습니다. 직접 깊이 프로그래밍하고 싶지 않더라도 머릿속의 아이디어를 현실로 만들고 싶다면 기본적인 문법과 용어를 알아두는 것만으로도 큰 도움이 됩니다. 저는 주로 YouTube 튜토리얼, 책, 그리고 AI를 통해 독학했고 초창기에는 많이 헤맸어요. 하지만 경험이 쌓이면서 처음에는 작은 프로젝트부터, 점차 큰 프로젝트까지 직접 만들 수 있게 되었습니다. 참고로 Project-Emira는 제가 혼자서 가장 크고 오래 작업해 온 프로젝트입니다.",
+          body: "먼저 AI 업계는 정말 빠르게 변하기 때문에 여기 적힌 정보가 최신이 아닐 수 있습니다. 최신 가이드부터 먼저 찾아보시는 걸 추천해요! 물론 모두를 대변할 수는 없지만, 어떤 언어든 프로그래밍이라는 기술을 익히는 데는 노력이 필요합니다. 요즘 같은 시대에 프로그래밍을 시작하려 하신다면 그 용기에 박수를 보냅니다. 저는 2019년쯤 Python과 JavaScript 같은 언어로 코딩을 시작했습니다. 직접 깊이 프로그래밍하고 싶지 않더라도 머릿속의 아이디어를 현실로 만들고 싶다면 기본적인 문법과 용어를 알아두는 것만으로도 큰 도움이 됩니다. 저는 주로 YouTube 튜토리얼, 책, 그리고 AI를 통해 독학했고 초창기에는 많이 헤맸어요. 하지만 경험이 쌓이면서 처음에는 작은 프로젝트부터, 점차 큰 프로젝트까지 직접 만들 수 있게 되었습니다. 참고로 Project Emira는 제가 혼자서 가장 크고 오래 작업해 온 프로젝트입니다.",
         },
         start: {
           heading: "Emira 같은 AI VTuber나 캐릭터는 어떻게 만드나요?",
-          body: "정확한 튜토리얼은 드릴 수 없습니다. 제가 이루고 싶은 목표가 있는데, 이 프로젝트를 오픈소스로 공개하거나 기술적 세부 사항을 공유하면 그 목표를 이룰 수 없기 때문입니다. 오픈소스 프로젝트가 나쁘다는 뜻은 아니지만, 오픈소스로 관리하려면 훨씬 더 많은 노력이 필요하고 특히 혼자 개발하는 입장에서는 그 과정을 별로 좋아하지 않습니다. 특정 오픈소스 AI VTuber 프로젝트를 추천하거나 홍보하지도 않으니, GitHub에서 직접 검색하거나 Gemini, ChatGPT 같은 AI에게 더 자세히 물어보시는 걸 권장합니다.",
+          body: "정확한 튜토리얼은 드릴 수 없습니다. 제가 이루고 싶은 목표가 있는데, 이 프로젝트를 오픈소스로 공개하거나 기술적 세부 사항을 공유하면 그 목표를 이룰 수 없기 때문입니다. 오픈소스 프로젝트가 나쁘다는 뜻은 아니지만, 혼자 개발하는 입장에서 오픈소스 프로젝트로 유지하는 데는 제가 감당할 수 있는 것보다 훨씬 많은 시간과 노력이 듭니다. 특정 오픈소스 AI VTuber 저장소를 직접 보증하거나 추천하지는 않으니, GitHub를 둘러보시거나 Gemini, ChatGPT 같은 AI에게 물어보며 본인 환경에 맞는 것을 찾아보시는 걸 권장합니다.",
         },
         begin: {
           heading: "그래서… 정말 어디서부터 시작하면 될까요?",
-          body: "첫 프로젝트로 AI VTuber를 만들고 싶다면 추천하지 않습니다. 첫 프로젝트로는 적합하지 않기 때문이에요. 첫 프로젝트는 단순하면서도 재미있는 것, 언어에 따라 보통 200~2,000줄 정도의 코드 규모가 이상적입니다. Emira의 런타임에 사용되는 정확한 코드 줄 수는 모르겠지만, 2026년 말에 마지막으로 확인했을 때 이미 30만 줄을 넘었습니다. AI 에이전트가 많은 일을 해낼 수 있는 건 사실이지만, 단 한 번의 완벽한 프롬프트로 전체 프로젝트를 만들어 낼 수 있을 거라고는 생각하지 않아요. 이미 몇 가지 프로젝트를 해 본 경험이 있다면, 먼저 튜토리얼을 하나 보고 거기서부터 본인만의 아이디어로 발전시켜 나가는 걸 추천합니다.",
+          body: "첫 프로젝트로 AI VTuber를 만드는 건 추천하지 않습니다. 한꺼번에 챙겨야 할 요소가 정말 많기 때문이에요. 첫 프로젝트는 단순하면서도 재미있는 것, 언어에 따라 보통 200~2,000줄 정도의 코드 규모가 이상적입니다. Emira의 런타임에 사용되는 정확한 코드 줄 수는 모르겠지만, 2026년 말에 마지막으로 확인했을 때 수십만 줄 규모였습니다. AI 에이전트가 많은 일을 해낼 수 있는 건 사실이지만, 단 한 번의 완벽한 프롬프트로 전체 프로젝트를 만들어 낼 수 있을 거라고는 생각하지 않아요. 이미 몇 가지 프로젝트를 해 본 경험이 있다면, 먼저 튜토리얼을 하나 보고 거기서부터 본인만의 아이디어로 발전시켜 나가는 걸 추천합니다.",
         },
       },
     },
