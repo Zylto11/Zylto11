@@ -25,6 +25,26 @@ function detectInitialLang() {
   return "en";
 }
 
+function applyCopyrightYear() {
+  const year = Math.max(2026, new Date().getUTCFullYear());
+  document.querySelectorAll(".footer-copy").forEach((el) => {
+    el.textContent = el.textContent.replace(/©\s*\d{4}/, `© ${year}`);
+  });
+}
+
+function scheduleNextUtcYearTick() {
+  const now = new Date();
+  const nextJan1Utc = Date.UTC(now.getUTCFullYear() + 1, 0, 1, 0, 0, 0, 0);
+  const msUntil = nextJan1Utc - now.getTime();
+  // Avoid 32-bit setTimeout overflow; schedule only when within 24 hours
+  if (msUntil > 0 && msUntil <= 86_400_000) {
+    window.setTimeout(() => {
+      applyCopyrightYear();
+      scheduleNextUtcYearTick();
+    }, msUntil + 50);
+  }
+}
+
 function applyLanguage(lang) {
   const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
   currentLang = TRANSLATIONS[lang] ? lang : "en";
@@ -66,6 +86,8 @@ function applyLanguage(lang) {
     const isActive = btn.getAttribute("data-lang") === currentLang;
     btn.setAttribute("aria-pressed", String(isActive));
   });
+
+  applyCopyrightYear();
 
   try {
     localStorage.setItem(STORAGE_KEY, currentLang);
@@ -181,6 +203,8 @@ function init() {
 
   bindPointerHighlights();
   bindCopyEmail();
+  applyCopyrightYear();
+  scheduleNextUtcYearTick();
   runIntroSweep({ keepTopbar: false });
 }
 
